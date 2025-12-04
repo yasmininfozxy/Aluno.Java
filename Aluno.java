@@ -28,8 +28,8 @@ public class Aluno {
         mediaFinal = 0.0f;
         frequencia = 0;
     }
-                                                                                       //setters (set...) para alterar valores
-    // ======== GETTERS E SETTERS ========                                             //getters (get...) para acessar informações
+                                                                                      
+    // ======== GETTERS E SETTERS ========                                             
     public void setNome(String nome) {
         nome = nome;
     }
@@ -145,6 +145,12 @@ public class Aluno {
         System.out.println("Situação: " + situacao());
         System.out.println("=============================");
     }
+    
+//componentes:
+    //Amélia
+    //Leonardo
+    //Willame
+    //Yasmin
 
 }
 
